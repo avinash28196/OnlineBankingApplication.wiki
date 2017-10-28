@@ -1,4 +1,4 @@
-![](https://github.com/avinash28196/OnlineBankingApplication/blob/master/Images/Screen%20Shot%202017-10-28%20at%207.34.52%20AM.png)# Welcome to the OnlineBankingApplication wiki!
+# Welcome to the OnlineBankingApplication wiki!
 
 ***
 
